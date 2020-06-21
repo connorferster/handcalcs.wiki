@@ -25,4 +25,4 @@ st.latex(latex_code)
 st.write("Vals from returned dict:")
 st.write("x_1:", vals["x_1"], "x_2:", vals["x_2"])
 ```
-![Streamlit example](https://github.com/connorferster/handcalcs/docs/images/example_streamlit.gif)
+![Streamlit example](https://github.com/connorferster/handcalcs/blob/master/docs/images/example_streamlit.gif)
