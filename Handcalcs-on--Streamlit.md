@@ -1,5 +1,7 @@
 Because streamlit can render Latex code, you can use the handcalcs decorator with streamlit widgets to dynamically render Latex calculations.
 
+This example can be found in the [Examples directory](https://github.com/connorferster/handcalcs/tree/master/Examples) in the repo.
+
 Code:
 
 ```python
