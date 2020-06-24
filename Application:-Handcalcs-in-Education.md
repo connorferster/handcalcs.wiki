@@ -12,4 +12,4 @@ The below example shows how Handcalcs can be used with Jupyter and Papermill to 
 
 5. Save your rendered notebooks as PDF with NBConvert.
 
-![Handcalcs in Education Demo](docs/images/handcalcs_education.gif)
+![Handcalcs in Education Demo](https://github.com/connorferster/handcalcs/raw/master/docs/images/handcalcs_education.gif)
